@@ -1,12 +1,12 @@
-# 🐾 PawSense – AI Dog Collar for Health, Location & Behavior Tracking
+# PawSense – AI Dog Collar for Health, Location & Behavior Tracking
 
-## 📖 About the Project
+## About the Project
 
 PawSense is an IoT-based smart dog collar project designed to monitor a dog's health, physical activity, geographical location, and surrounding air quality.
 
 The system uses sensors connected to an ESP32 microcontroller to collect monitoring data. The collected information is intended to be made accessible through a mobile application and web platform, helping pet owners stay informed about their dog's well-being and safety.
 
-## 🎯 Project Objectives
+## Project Objectives
 
 - Monitor a dog's heart rate and SpO₂ levels.
 - Track physical activity and movement patterns.
@@ -16,7 +16,7 @@ The system uses sensors connected to an ESP32 microcontroller to collect monitor
 - Maintain vaccination records and reminders.
 - Help pet owners stay informed about their dog's health and safety.
 
-## ✨ Key Features
+## Key Features
 
 - **Pet Profile Management:** Maintain individual pet information.
 - **Health Monitoring:** Display heart rate, SpO₂, and air-quality information.
@@ -29,7 +29,7 @@ The system uses sensors connected to an ESP32 microcontroller to collect monitor
 
 *Note: Some features are under development. Certain application screens currently use sample data; live sensor integration is planned.*
 
-## 🛠️ Technologies Used
+## Technologies Used
 
 ### Software Technologies
 
@@ -52,7 +52,7 @@ The system uses sensors connected to an ESP32 microcontroller to collect monitor
 | TP4056 | Battery charging |
 | 3.7V LiPo Battery | Power supply |
 
-## 🏗️ System Architecture
+## System Architecture
 
 The planned system follows this data flow:
 
@@ -72,7 +72,7 @@ Health & Motion Sensors
 Flutter App    React Web App
 ```
 
-## 📂 Project Structure
+## Project Structure
 
 ```text
 PawSense/
@@ -100,7 +100,7 @@ PawSense/
 └── README.md
 ```
 
-## 📊 Development Status
+##  Development Status
 
 | Project Component | Status |
 |---|---|
@@ -112,18 +112,21 @@ PawSense/
 | React Web Application | In development |
 | Live Data Integration | Pending |
 
-## 👩‍💻 Project Team
+## Project Team
 
 1. Payal Patil
 2. Samiksha Patil
 3. Aqsa Pathan
 
-## 🌟 Project Vision
+## Project Guide
+Mr. Ganesh B. Koravi
+
+## Project Vision
 
 To develop an intelligent and accessible pet-monitoring solution that supports pet owners in understanding their dog's health, activity, location, and overall well-being.
 
----
 
-**Project Name:** PawSense
+
+**Project Name:** PawSense: AI Dog Collar
 
 **Project Domain:** Internet of Things (IoT), Artificial Intelligence, Mobile Application Development, and Pet Technology
